@@ -29,12 +29,6 @@ I'm a passionate full-stack developer with a focus on **browser extensions**, **
 | [one-click-extensions-manager](https://github.com/hankxdev/one-click-extensions-manager) | Chrome extension manager for easy organization and control | ⭐ 255 | JavaScript |
 
 
-### 🤖 Active AI & Full-Stack Projects
-- **[IronTrack-AI](https://github.com/hankxdev/IronTrack-AI)** - AI-driven gym tracking application (TypeScript)
-  - [Mobile App (Flutter)](https://github.com/hankxdev/IronTrack-AI-Flutter)
-
-- **[timelogger](https://github.com/hankxdev/timelogger)** - Time tracking application (TypeScript)
-  - [Backend](https://github.com/hankxdev/timelogger-backend)
 
 ### 🔌 Productivity Tools
 - [edge-webstore-upload](https://github.com/hankxdev/edge-webstore-upload) - CLI tool for Edge extensions
